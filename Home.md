@@ -1,5 +1,3 @@
-# Welcome to MaTeX!
-
 ## Description
 
 **MaTeX** is a project developed by OrthoPole. It defines the `MaTeX` language and provides a compiler to generate latex package from an `.mtx` file.
