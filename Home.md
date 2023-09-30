@@ -22,4 +22,4 @@ The project is currently at version 1.0.1. The version 1.1 is being developed, w
 
 ## Copyright
 
-Copyright [OrthoPole](github.com/topfyf) 2023. All rights reserved.
+Copyright 2023 [OrthoPole](github.com/topfyf). All rights reserved.
