@@ -2,7 +2,7 @@
 
 **MaTeX** is a project developed by OrthoPole. It defines the `MaTeX` language and provides a compiler to generate latex package from an `.mtx` file.
 
-## Advantage
+# Advantage
 
 The main goal of **MaTeX** is to make latex package nicer. One of the main features is that it uses more natural language, like `sql`. For example, you may use `DEF \N TO BE \mathbb{N}` to generate command `\def\N{\mathbb{N}}`.
 
