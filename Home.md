@@ -1,4 +1,4 @@
-## Description
+# Description
 
 **MaTeX** is a project developed by OrthoPole. It defines the `MaTeX` language and provides a compiler to generate latex package from an `.mtx` file.
 
@@ -16,10 +16,10 @@ END FOR
 
 That saves a lot of effort.
 
-## Development
+# Development
 
 The project is currently at version 1.0.1. The version 1.1 is being developed, where commands about environments will be added. Coming soon.
 
-## Copyright
+# Copyright
 
 Copyright 2023 [OrthoPole](github.com/topfyf). All rights reserved.
