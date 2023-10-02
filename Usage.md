@@ -25,7 +25,7 @@ Except the `VERSION` command, all other commands in matex1 are of 3 characters. 
 | `FOR %1 IN %2` | Create a variable named `%1` and let it iterate throughout characters in `%2` |
 | `PAC %1 (OPTION %2)` | `\usepackage([%2]){%1}` |
 | `RAW %1` | `%1` |
-| `THM %1 (COUNTER %2) NAME %3 UNDER %4` | `\newtheorem{%1}([%2]){%3}([%4])` |
+| `THM %1 (COUNTER %2) NAME %3 (UNDER %4) (STYLE %5)` | `(\theoremstyle{%5})\newtheorem{%1}([%2]){%3}([%4])` |
 
 You may use a pair of `%` to enter python mode in any position of a parameter. The compiler will view the code between `%`s as a python expression and call `eval` function to calculate it. If the command is in a loop, then the iterated variable can be used in the expression. For example,
 
